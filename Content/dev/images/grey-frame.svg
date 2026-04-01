@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="76px" height="89px" viewBox="0 0 76 89" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 16@2x</title>
+    <defs>
+        <linearGradient x1="87.3827734%" y1="-5.51393424%" x2="38.7643448%" y2="71.3699368%" id="linearGradient-1">
+            <stop stop-color="#9B9B9B" offset="0%"></stop>
+            <stop stop-color="#9B9B9B" offset="41.7265564%"></stop>
+            <stop stop-color="#D0D0D0" offset="69.2640172%"></stop>
+            <stop stop-color="#D4D4D4" offset="86.4010257%"></stop>
+            <stop stop-color="#E6E6E6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="66.0145948%" y1="68.4978172%" x2="20.5991027%" y2="-3.57389417%" id="linearGradient-2">
+            <stop stop-color="#E6E6E6" offset="0%"></stop>
+            <stop stop-color="#D4D4D4" offset="13.5989743%"></stop>
+            <stop stop-color="#D0D0D0" offset="30.7359828%"></stop>
+            <stop stop-color="#9B9B9B" offset="58.2734436%"></stop>
+            <stop stop-color="#9B9B9B" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="45.4893145%" x2="-4.17245929%" y2="46.5726696%" id="linearGradient-3">
+            <stop stop-color="#E6E6E6" offset="0%"></stop>
+            <stop stop-color="#D4D4D4" offset="13.5989743%"></stop>
+            <stop stop-color="#BABABA" offset="24.5236425%"></stop>
+            <stop stop-color="#CDCDCD" offset="37.5794938%"></stop>
+            <stop stop-color="#E6E6E6" offset="68.8181769%"></stop>
+            <stop stop-color="#9B9B9B" offset="93.8111619%"></stop>
+            <stop stop-color="#FCFCFC" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Prototypes" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Amaly/default" transform="translate(-409.000000, -717.000000)">
+            <g id="Group-2-Copy-6" transform="translate(165.000000, 687.000000)">
+                <g id="Group-46" transform="translate(19.000000, 19.000000)">
+                    <g id="Group-16" transform="translate(225.000000, 11.000000)">
+                        <path d="M30.8335798,75.325239 L22.1151301,88.3137059 L18.1004847,80.1394205 L9,79.7966408 L16.1717677,69.1090397 C20.4856159,72.141519 25.458766,74.2994649 30.8335798,75.325239 Z" id="Combined-Shape" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                        <path d="M59.7792339,69.1434263 L66.9288823,79.7966408 L57.8283976,80.1394205 L53.8137522,88.3137059 L45.1030279,75.3372813 C50.4817821,74.3202618 55.4597679,72.1697264 59.7792339,69.1434263 Z" id="Combined-Shape" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <circle id="Oval" stroke="url(#linearGradient-3)" stroke-width="3" cx="38" cy="38" r="36.5"></circle>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
